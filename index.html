@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Mazen's Solutions & Tools</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <!-- Google Font for a clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom animation for the header title */
+        @keyframes pulse-glow {
+            0%, 100% {
+                text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+            }
+            50% {
+                text-shadow: 0 0 20px rgba(255, 255, 255, 1);
+            }
+        }
+        .header-glow {
+            animation: pulse-glow 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+    <!-- Main Container -->
+    <div class="relative w-full max-w-5xl bg-gradient-to-br from-sky-400 to-cyan-400 rounded-3xl shadow-2xl p-8 transition-all duration-300">
+        <!-- Logo Image - Using a placeholder since local images are not supported -->
+        <img src="https://placehold.co/100x100/ffffff/333333?text=MB" alt="Dr Mazen Badawy logo" class="absolute top-4 right-4 w-16 h-16 rounded-full shadow-xl object-cover border-2 border-white">
+        
+        <!-- Header Section -->
+        <header class="text-center text-white mb-8">
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-2 text-shadow">
+                Developed by Dr. Mazen Badawy – Doctorate of English Teaching & Testing
+            </h1>
+            <h2 class="text-4xl sm:text-5xl font-bold tracking-tight mt-4 header-glow">
+                My Solutions & Tools
+            </h2>
+        </header>
+
+        <!-- Buttons Grid -->
+        <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Button Template -->
+            <a href="https://mazenegykfs.github.io/t-test/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-chart-bar text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">t-Test</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Non-Parametric/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-chart-pie text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Non-Parametric</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/One-Way-ANOVA-Calculator/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-calculator text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">One-Way ANOVA</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Correlation/index.html" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-sync-alt text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Correlation</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/MCQ-Item-Evaluator/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-tasks text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">MCQ Item Evaluator</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Normality/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-chart-line text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Normality Distribution</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Item-Discrimination-Analyser/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-filter text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Item Discrimination</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/z-score/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-calculator text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Z & T Score</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Reliability-Tests/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-check-double text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Reliability Tests</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/2wayANOVA/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-layer-group text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">2-Way ANOVA</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/questionnaire_advanced/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-poll-h text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Questionnaire Analysis</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Simple_Questionnaire/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-clipboard-list text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Simple Questionnaire</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/excel_report_generator-v2/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-file-excel text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Excel Report Generator</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Placement-and-Preferences/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-map-pin text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Preferences & Placement</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/staff_hours/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-clock text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Staff Hours Calculator</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Youth_Care/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-child text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Youth Care Reporter</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Docx-to-PPTX---Copy/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-file-powerpoint text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Docx to PowerPoint</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Test_Homepage/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-file-alt text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">My Tests Home Page</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Courses_filter/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-chalkboard-teacher text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Teachers' Course Selection</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Content-Analysis/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-search text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Content Analyser</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Flipped-Classroom/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-retweet text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Flipped Classroom</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Flashcards/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-clone text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Interactive Flashcards</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/MyCv/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-id-card text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">My CV</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/Hasnaa-CV/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-id-card text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Dr Hasnaa's CV</span>
+            </a>
+            <a href="https://mazenegykfs.github.io/DrAmira-s-CV/" target="_blank" rel="noopener noreferrer" class="group bg-white/90 backdrop-blur-sm text-gray-800 p-4 rounded-xl shadow-lg flex items-center justify-center space-x-3 transform transition-all duration-300 hover:-translate-y-1.5 hover:scale-105 hover:shadow-2xl hover:bg-white">
+                <i class="fas fa-id-card text-2xl text-sky-500 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                <span class="font-semibold text-lg">Dr Amira's CV</span>
+            </a>
+        </main>
+    </div>
+</body>
+</html>
+
